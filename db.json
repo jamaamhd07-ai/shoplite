@@ -1,0 +1,613 @@
+{
+ "categories": [
+  {
+   "id": 1,
+   "nom": "Maroquinerie"
+  },
+  {
+   "id": 2,
+   "nom": "Céramique"
+  },
+  {
+   "id": 3,
+   "nom": "Textile"
+  },
+  {
+   "id": 4,
+   "nom": "Cosmétiques"
+  }
+ ],
+ "products": [
+  {
+   "id": 1,
+   "titre": "Sac en cuir 1",
+   "description": "Fait à la main par la coopérative.",
+   "categoryId": 1,
+   "prix": 4500,
+   "stock": 2,
+   "note": 3,
+   "nbAvis": 5,
+   "images": [
+    "https://picsum.photos/seed/1/600/600"
+   ],
+   "creeLe": "2026-09-01T00:00:00.000Z"
+  },
+  {
+   "id": 2,
+   "titre": "Tajine décoratif 1",
+   "description": "Fait à la main par la coopérative.",
+   "categoryId": 2,
+   "prix": 8200,
+   "stock": 3,
+   "note": 3.5,
+   "nbAvis": 6,
+   "images": [
+    "https://picsum.photos/seed/2/600/600"
+   ],
+   "creeLe": "2026-09-02T00:00:00.000Z"
+  },
+  {
+   "id": 3,
+   "titre": "Couverture tissée 1",
+   "description": "Fait à la main par la coopérative.",
+   "categoryId": 3,
+   "prix": 11900,
+   "stock": 4,
+   "note": 4,
+   "nbAvis": 7,
+   "images": [
+    "https://picsum.photos/seed/3/600/600"
+   ],
+   "creeLe": "2026-09-03T00:00:00.000Z"
+  },
+  {
+   "id": 4,
+   "titre": "Savon à l’argan 1",
+   "description": "Fait à la main par la coopérative.",
+   "categoryId": 4,
+   "prix": 15600,
+   "stock": 5,
+   "note": 4.5,
+   "nbAvis": 8,
+   "images": [
+    "https://picsum.photos/seed/4/600/600"
+   ],
+   "creeLe": "2026-09-04T00:00:00.000Z"
+  },
+  {
+   "id": 5,
+   "titre": "Sac en cuir 2",
+   "description": "Fait à la main par la coopérative.",
+   "categoryId": 1,
+   "prix": 19300,
+   "stock": 6,
+   "note": 5,
+   "nbAvis": 9,
+   "images": [
+    "https://picsum.photos/seed/5/600/600"
+   ],
+   "creeLe": "2026-09-05T00:00:00.000Z"
+  },
+  {
+   "id": 6,
+   "titre": "Tajine décoratif 2",
+   "description": "Fait à la main par la coopérative.",
+   "categoryId": 2,
+   "prix": 23000,
+   "stock": 0,
+   "note": 3,
+   "nbAvis": 10,
+   "images": [
+    "https://picsum.photos/seed/6/600/600"
+   ],
+   "creeLe": "2026-09-06T00:00:00.000Z"
+  },
+  {
+   "id": 7,
+   "titre": "Couverture tissée 2",
+   "description": "Fait à la main par la coopérative.",
+   "categoryId": 3,
+   "prix": 26700,
+   "stock": 8,
+   "note": 3.5,
+   "nbAvis": 11,
+   "images": [
+    "https://picsum.photos/seed/7/600/600"
+   ],
+   "creeLe": "2026-09-07T00:00:00.000Z"
+  },
+  {
+   "id": 8,
+   "titre": "Savon à l’argan 2",
+   "description": "Fait à la main par la coopérative.",
+   "categoryId": 4,
+   "prix": 30400,
+   "stock": 9,
+   "note": 4,
+   "nbAvis": 12,
+   "images": [
+    "https://picsum.photos/seed/8/600/600"
+   ],
+   "creeLe": "2026-09-08T00:00:00.000Z"
+  },
+  {
+   "id": 9,
+   "titre": "Sac en cuir 3",
+   "description": "Fait à la main par la coopérative.",
+   "categoryId": 1,
+   "prix": 34100,
+   "stock": 10,
+   "note": 4.5,
+   "nbAvis": 13,
+   "images": [
+    "https://picsum.photos/seed/9/600/600"
+   ],
+   "creeLe": "2026-09-09T00:00:00.000Z"
+  },
+  {
+   "id": 10,
+   "titre": "Tajine décoratif 3",
+   "description": "Fait à la main par la coopérative.",
+   "categoryId": 2,
+   "prix": 37800,
+   "stock": 11,
+   "note": 5,
+   "nbAvis": 14,
+   "images": [
+    "https://picsum.photos/seed/10/600/600"
+   ],
+   "creeLe": "2026-09-10T00:00:00.000Z"
+  },
+  {
+   "id": 11,
+   "titre": "Couverture tissée 3",
+   "description": "Fait à la main par la coopérative.",
+   "categoryId": 3,
+   "prix": 41500,
+   "stock": 12,
+   "note": 3,
+   "nbAvis": 15,
+   "images": [
+    "https://picsum.photos/seed/11/600/600"
+   ],
+   "creeLe": "2026-09-11T00:00:00.000Z"
+  },
+  {
+   "id": 12,
+   "titre": "Savon à l’argan 3",
+   "description": "Fait à la main par la coopérative.",
+   "categoryId": 4,
+   "prix": 45200,
+   "stock": 2,
+   "note": 3.5,
+   "nbAvis": 16,
+   "images": [
+    "https://picsum.photos/seed/12/600/600"
+   ],
+   "creeLe": "2026-09-12T00:00:00.000Z"
+  },
+  {
+   "id": 13,
+   "titre": "Sac en cuir 4",
+   "description": "Fait à la main par la coopérative.",
+   "categoryId": 1,
+   "prix": 48900,
+   "stock": 3,
+   "note": 4,
+   "nbAvis": 17,
+   "images": [
+    "https://picsum.photos/seed/13/600/600"
+   ],
+   "creeLe": "2026-09-13T00:00:00.000Z"
+  },
+  {
+   "id": 14,
+   "titre": "Tajine décoratif 4",
+   "description": "Fait à la main par la coopérative.",
+   "categoryId": 2,
+   "prix": 52600,
+   "stock": 4,
+   "note": 4.5,
+   "nbAvis": 18,
+   "images": [
+    "https://picsum.photos/seed/14/600/600"
+   ],
+   "creeLe": "2026-09-14T00:00:00.000Z"
+  },
+  {
+   "id": 15,
+   "titre": "Couverture tissée 4",
+   "description": "Fait à la main par la coopérative.",
+   "categoryId": 3,
+   "prix": 56300,
+   "stock": 5,
+   "note": 5,
+   "nbAvis": 19,
+   "images": [
+    "https://picsum.photos/seed/15/600/600"
+   ],
+   "creeLe": "2026-09-15T00:00:00.000Z"
+  },
+  {
+   "id": 16,
+   "titre": "Savon à l’argan 4",
+   "description": "Fait à la main par la coopérative.",
+   "categoryId": 4,
+   "prix": 60000,
+   "stock": 6,
+   "note": 3,
+   "nbAvis": 20,
+   "images": [
+    "https://picsum.photos/seed/16/600/600"
+   ],
+   "creeLe": "2026-09-16T00:00:00.000Z"
+  },
+  {
+   "id": 17,
+   "titre": "Sac en cuir 5",
+   "description": "Fait à la main par la coopérative.",
+   "categoryId": 1,
+   "prix": 63700,
+   "stock": 7,
+   "note": 3.5,
+   "nbAvis": 21,
+   "images": [
+    "https://picsum.photos/seed/17/600/600"
+   ],
+   "creeLe": "2026-09-17T00:00:00.000Z"
+  },
+  {
+   "id": 18,
+   "titre": "Tajine décoratif 5",
+   "description": "Fait à la main par la coopérative.",
+   "categoryId": 2,
+   "prix": 67400,
+   "stock": 0,
+   "note": 4,
+   "nbAvis": 22,
+   "images": [
+    "https://picsum.photos/seed/18/600/600"
+   ],
+   "creeLe": "2026-09-18T00:00:00.000Z"
+  },
+  {
+   "id": 19,
+   "titre": "Couverture tissée 5",
+   "description": "Fait à la main par la coopérative.",
+   "categoryId": 3,
+   "prix": 71100,
+   "stock": 9,
+   "note": 4.5,
+   "nbAvis": 23,
+   "images": [
+    "https://picsum.photos/seed/19/600/600"
+   ],
+   "creeLe": "2026-09-19T00:00:00.000Z"
+  },
+  {
+   "id": 20,
+   "titre": "Savon à l’argan 5",
+   "description": "Fait à la main par la coopérative.",
+   "categoryId": 4,
+   "prix": 74800,
+   "stock": 10,
+   "note": 5,
+   "nbAvis": 24,
+   "images": [
+    "https://picsum.photos/seed/20/600/600"
+   ],
+   "creeLe": "2026-09-20T00:00:00.000Z"
+  },
+  {
+   "id": 21,
+   "titre": "Sac en cuir 6",
+   "description": "Fait à la main par la coopérative.",
+   "categoryId": 1,
+   "prix": 78500,
+   "stock": 11,
+   "note": 3,
+   "nbAvis": 25,
+   "images": [
+    "https://picsum.photos/seed/21/600/600"
+   ],
+   "creeLe": "2026-09-21T00:00:00.000Z"
+  },
+  {
+   "id": 22,
+   "titre": "Tajine décoratif 6",
+   "description": "Fait à la main par la coopérative.",
+   "categoryId": 2,
+   "prix": 82200,
+   "stock": 12,
+   "note": 3.5,
+   "nbAvis": 26,
+   "images": [
+    "https://picsum.photos/seed/22/600/600"
+   ],
+   "creeLe": "2026-09-22T00:00:00.000Z"
+  },
+  {
+   "id": 23,
+   "titre": "Couverture tissée 6",
+   "description": "Fait à la main par la coopérative.",
+   "categoryId": 3,
+   "prix": 85900,
+   "stock": 2,
+   "note": 4,
+   "nbAvis": 27,
+   "images": [
+    "https://picsum.photos/seed/23/600/600"
+   ],
+   "creeLe": "2026-09-23T00:00:00.000Z"
+  },
+  {
+   "id": 24,
+   "titre": "Savon à l’argan 6",
+   "description": "Fait à la main par la coopérative.",
+   "categoryId": 4,
+   "prix": 89600,
+   "stock": 3,
+   "note": 4.5,
+   "nbAvis": 28,
+   "images": [
+    "https://picsum.photos/seed/24/600/600"
+   ],
+   "creeLe": "2026-09-24T00:00:00.000Z"
+  },
+  {
+   "id": 25,
+   "titre": "Sac en cuir 7",
+   "description": "Fait à la main par la coopérative.",
+   "categoryId": 1,
+   "prix": 93300,
+   "stock": 4,
+   "note": 5,
+   "nbAvis": 29,
+   "images": [
+    "https://picsum.photos/seed/25/600/600"
+   ],
+   "creeLe": "2026-09-25T00:00:00.000Z"
+  },
+  {
+   "id": 26,
+   "titre": "Tajine décoratif 7",
+   "description": "Fait à la main par la coopérative.",
+   "categoryId": 2,
+   "prix": 7000,
+   "stock": 5,
+   "note": 3,
+   "nbAvis": 30,
+   "images": [
+    "https://picsum.photos/seed/26/600/600"
+   ],
+   "creeLe": "2026-09-26T00:00:00.000Z"
+  },
+  {
+   "id": 27,
+   "titre": "Couverture tissée 7",
+   "description": "Fait à la main par la coopérative.",
+   "categoryId": 3,
+   "prix": 10700,
+   "stock": 6,
+   "note": 3.5,
+   "nbAvis": 31,
+   "images": [
+    "https://picsum.photos/seed/27/600/600"
+   ],
+   "creeLe": "2026-09-27T00:00:00.000Z"
+  },
+  {
+   "id": 28,
+   "titre": "Savon à l’argan 7",
+   "description": "Fait à la main par la coopérative.",
+   "categoryId": 4,
+   "prix": 14400,
+   "stock": 7,
+   "note": 4,
+   "nbAvis": 32,
+   "images": [
+    "https://picsum.photos/seed/28/600/600"
+   ],
+   "creeLe": "2026-09-28T00:00:00.000Z"
+  },
+  {
+   "id": 29,
+   "titre": "Sac en cuir 8",
+   "description": "Fait à la main par la coopérative.",
+   "categoryId": 1,
+   "prix": 18100,
+   "stock": 8,
+   "note": 4.5,
+   "nbAvis": 33,
+   "images": [
+    "https://picsum.photos/seed/29/600/600"
+   ],
+   "creeLe": "2026-09-29T00:00:00.000Z"
+  },
+  {
+   "id": 30,
+   "titre": "Tajine décoratif 8",
+   "description": "Fait à la main par la coopérative.",
+   "categoryId": 2,
+   "prix": 21800,
+   "stock": 0,
+   "note": 5,
+   "nbAvis": 34,
+   "images": [
+    "https://picsum.photos/seed/30/600/600"
+   ],
+   "creeLe": "2026-09-30T00:00:00.000Z"
+  },
+  {
+   "id": 31,
+   "titre": "Couverture tissée 8",
+   "description": "Fait à la main par la coopérative.",
+   "categoryId": 3,
+   "prix": 25500,
+   "stock": 10,
+   "note": 3,
+   "nbAvis": 35,
+   "images": [
+    "https://picsum.photos/seed/31/600/600"
+   ],
+   "creeLe": "2026-10-01T00:00:00.000Z"
+  },
+  {
+   "id": 32,
+   "titre": "Savon à l’argan 8",
+   "description": "Fait à la main par la coopérative.",
+   "categoryId": 4,
+   "prix": 29200,
+   "stock": 11,
+   "note": 3.5,
+   "nbAvis": 36,
+   "images": [
+    "https://picsum.photos/seed/32/600/600"
+   ],
+   "creeLe": "2026-10-02T00:00:00.000Z"
+  },
+  {
+   "id": 33,
+   "titre": "Sac en cuir 9",
+   "description": "Fait à la main par la coopérative.",
+   "categoryId": 1,
+   "prix": 32900,
+   "stock": 12,
+   "note": 4,
+   "nbAvis": 37,
+   "images": [
+    "https://picsum.photos/seed/33/600/600"
+   ],
+   "creeLe": "2026-10-03T00:00:00.000Z"
+  },
+  {
+   "id": 34,
+   "titre": "Tajine décoratif 9",
+   "description": "Fait à la main par la coopérative.",
+   "categoryId": 2,
+   "prix": 36600,
+   "stock": 2,
+   "note": 4.5,
+   "nbAvis": 38,
+   "images": [
+    "https://picsum.photos/seed/34/600/600"
+   ],
+   "creeLe": "2026-10-04T00:00:00.000Z"
+  },
+  {
+   "id": 35,
+   "titre": "Couverture tissée 9",
+   "description": "Fait à la main par la coopérative.",
+   "categoryId": 3,
+   "prix": 40300,
+   "stock": 3,
+   "note": 5,
+   "nbAvis": 39,
+   "images": [
+    "https://picsum.photos/seed/35/600/600"
+   ],
+   "creeLe": "2026-10-05T00:00:00.000Z"
+  },
+  {
+   "id": 36,
+   "titre": "Savon à l’argan 9",
+   "description": "Fait à la main par la coopérative.",
+   "categoryId": 4,
+   "prix": 44000,
+   "stock": 4,
+   "note": 3,
+   "nbAvis": 40,
+   "images": [
+    "https://picsum.photos/seed/36/600/600"
+   ],
+   "creeLe": "2026-10-06T00:00:00.000Z"
+  },
+  {
+   "id": 37,
+   "titre": "Sac en cuir 10",
+   "description": "Fait à la main par la coopérative.",
+   "categoryId": 1,
+   "prix": 47700,
+   "stock": 5,
+   "note": 3.5,
+   "nbAvis": 41,
+   "images": [
+    "https://picsum.photos/seed/37/600/600"
+   ],
+   "creeLe": "2026-10-07T00:00:00.000Z"
+  },
+  {
+   "id": 38,
+   "titre": "Tajine décoratif 10",
+   "description": "Fait à la main par la coopérative.",
+   "categoryId": 2,
+   "prix": 51400,
+   "stock": 6,
+   "note": 4,
+   "nbAvis": 42,
+   "images": [
+    "https://picsum.photos/seed/38/600/600"
+   ],
+   "creeLe": "2026-10-08T00:00:00.000Z"
+  },
+  {
+   "id": 39,
+   "titre": "Couverture tissée 10",
+   "description": "Fait à la main par la coopérative.",
+   "categoryId": 3,
+   "prix": 55100,
+   "stock": 7,
+   "note": 4.5,
+   "nbAvis": 43,
+   "images": [
+    "https://picsum.photos/seed/39/600/600"
+   ],
+   "creeLe": "2026-10-09T00:00:00.000Z"
+  },
+  {
+   "id": 40,
+   "titre": "Savon à l’argan 10",
+   "description": "Fait à la main par la coopérative.",
+   "categoryId": 4,
+   "prix": 58800,
+   "stock": 8,
+   "note": 5,
+   "nbAvis": 44,
+   "images": [
+    "https://picsum.photos/seed/40/600/600"
+   ],
+   "creeLe": "2026-10-10T00:00:00.000Z"
+  }
+ ],
+ "users": [
+  {
+   "id": 1,
+   "nom": "Admin",
+   "email": "admin@shoplite.ma",
+   "password": "admin1234",
+   "role": "admin"
+  },
+  {
+   "id": 2,
+   "nom": "Salma",
+   "email": "salma@exemple.ma",
+   "password": "client1234",
+   "role": "client"
+  }
+ ],
+ "promos": [
+  {
+   "id": 1,
+   "code": "ETUDIANT10",
+   "pourcentage": 10,
+   "actif": true
+  },
+  {
+   "id": 2,
+   "code": "SOLDES30",
+   "pourcentage": 30,
+   "actif": false
+  }
+ ],
+ "orders": []
+}

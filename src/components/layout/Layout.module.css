@@ -1,0 +1,128 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-bg);
+}
+
+.headerTop {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+.searchForm {
+  display: flex;
+  gap: var(--space-2);
+  flex: 1;
+  min-width: 200px;
+  max-width: 440px;
+}
+
+.searchForm input {
+  flex: 1;
+  min-width: 0;
+}
+
+.actionsMobile {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.panierBtn {
+  background: var(--color-surface);
+  color: var(--color-text);
+  border-color: var(--color-border);
+}
+
+.badge {
+  background: var(--color-alert);
+  color: var(--color-on-primary);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 999px;
+}
+
+.burgerBtn {
+  display: inline-flex;
+  background: var(--color-surface);
+  color: var(--color-text);
+  border-color: var(--color-border);
+}
+
+.nav {
+  display: none;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.navOuverte {
+  display: flex;
+}
+
+.lien,
+.actif {
+  color: var(--color-text);
+  text-decoration: none;
+  padding: var(--space-1) 0;
+}
+
+.actif {
+  color: var(--color-primary);
+  border-bottom: 2px solid var(--color-primary);
+  font-weight: 600;
+}
+
+@media (min-width: 768px) {
+  .header {
+    max-width: 1140px;
+    width: 100%;
+    margin: 0 auto;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .burgerBtn {
+    display: none;
+  }
+
+  .nav {
+    display: flex;
+    flex-direction: row;
+    gap: var(--space-4);
+  }
+}
+
+.contenu {
+  flex: 1;
+  width: 100%;
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: var(--space-6) var(--space-4);
+}
+
+.footer {
+  padding: var(--space-4);
+  background: var(--color-surface);
+  color: var(--color-muted);
+  text-align: center;
+  border-top: 1px solid var(--color-border);
+}
